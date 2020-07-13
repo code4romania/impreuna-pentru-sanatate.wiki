@@ -23,6 +23,11 @@ docker-compose up -d
 docker exec -it helpforhealth_web bash
 ```
 
+```cd app```
+`php artisan migrate --seed`
+`cp .env.example .env`
+`php artisan key:generate`
+
 - Access the application
 ```http request
 http://helpforhealth.local
