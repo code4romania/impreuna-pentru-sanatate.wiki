@@ -32,6 +32,7 @@ docker exec -it helpforhealth_web bash
 `php artisan key:generate`
 
 - Run on your machine, in project folder.
+
 `npm install`
 
 `npm run dev`
