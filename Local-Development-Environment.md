@@ -24,9 +24,17 @@ docker exec -it helpforhealth_web bash
 ```
 
 ```cd app```
+
 `php artisan migrate --seed`
+
 `cp .env.example .env`
+
 `php artisan key:generate`
+
+- Run on your machine, in project folder.
+`npm install`
+
+`npm run dev`
 
 - Access the application
 ```http request
